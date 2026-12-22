@@ -6,4 +6,5 @@ Planned functionality:
 
 - User registration
 - User login
+- Password reset
 - Authentication validation
