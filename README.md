@@ -33,3 +33,8 @@ Two developers will collaborate on this project.
 
 Developers will use Git and GitHub to manage branches,
 commits, pull requests, code reviews and merge conflicts.
+
+## Project Maintenance
+
+Project documentation is regularly reviewed and updated
+to keep development information clear and accurate.
